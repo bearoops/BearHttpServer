@@ -17,6 +17,7 @@
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "2803A28B30B9D98A00796C77"
                BuildableName = "BearHttpServerRouting.framework"
+               BlueprintName = "BearHttpServerRouting"
                ReferencedContainer = "container:BearHttpServer.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
@@ -36,6 +37,7 @@
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "2803A29330B9D98A00796C77"
                BuildableName = "BearHttpServerRoutingTests.xctest"
+               BlueprintName = "BearHttpServerRoutingTests"
                ReferencedContainer = "container:BearHttpServer.xcodeproj">
             </BuildableReference>
          </TestableReference>
@@ -64,6 +66,7 @@
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "2803A28B30B9D98A00796C77"
             BuildableName = "BearHttpServerRouting.framework"
+            BlueprintName = "BearHttpServerRouting"
             ReferencedContainer = "container:BearHttpServer.xcodeproj">
          </BuildableReference>
       </MacroExpansion>

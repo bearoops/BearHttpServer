@@ -21,6 +21,7 @@
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "2803A29330B9D98A00796C77"
                BuildableName = "BearHttpServerRoutingTests.xctest"
+               BlueprintName = "BearHttpServerRoutingTests"
                ReferencedContainer = "container:BearHttpServer.xcodeproj">
             </BuildableReference>
          </TestableReference>
